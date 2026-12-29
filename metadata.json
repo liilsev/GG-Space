@@ -1,0 +1,6 @@
+{
+  "name": "Goat Game Space",
+  "description": "Gaming optimization dashboard with customizable game launcher, real-time FPS and hardware floating overlay, Do Not Disturb controls, voice changer, quick pop-up apps, and fine-grained touch sensitivity tuning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
